@@ -1,8 +1,8 @@
 # 🌍 RoamWise AI — Advanced Travel Planner
 
-**An intelligent multi-agent travel planning system powered by FREE AI providers**
+**An intelligent multi-agent travel planning system **
 
-Built with LangGraph, Free AI APIs (Groq, Gemini, Cohere, Mistral), and DuckDuckGo search — no expensive APIs, no credit cards needed!
+Built with LangGraph,  and DuckDuckGo search — no expensive APIs, no credit cards needed!
 
 ## ✨ Features
 
@@ -14,14 +14,6 @@ Built with LangGraph, Free AI APIs (Groq, Gemini, Cohere, Mistral), and DuckDuck
 - **Accommodation Agent**: Discovers suitable lodging with budget considerations
 - **Itinerary Agent**: Creates detailed day-by-day travel plans
 - **Decision Node**: Handles user confirmations and workflow routing
-
-### 💰 100% FREE
-- **Groq** (Llama 3.3 70B) — Fastest & Most Reliable
-- **Google Gemini** — Quality responses, free tier
-- **Cohere Command-R** — Stable and capable
-- **Mistral AI** — Alternative option
-- **DuckDuckGo Search** — No API key needed, completely free
-- **Automatic Fallback** — System switches providers if one fails
 
 ### 🔄 Stateful Conversations
 - In-memory checkpointing for multi-turn interactions
@@ -56,33 +48,7 @@ source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 2. Get FREE API Keys (Takes 2 minutes!)
-
-#### 🚀 Groq (Recommended)
-1. Go to https://console.groq.com
-2. Sign up with Google/GitHub
-3. Create API key
-4. Copy key to .env
-
-#### 🔮 Google Gemini
-1. Go to https://aistudio.google.com
-2. Click "Get API Key"
-3. Create API key
-4. Copy key to .env
-
-#### 🦜 Cohere
-1. Go to https://dashboard.cohere.com
-2. Sign up
-3. Create API key
-4. Copy key to .env
-
-#### 🌟 Mistral
-1. Go to https://console.mistral.ai
-2. Sign up
-3. Create API key
-4. Copy key to .env
-
-### 3. Configure Environment
+### 2. Configure Environment
 
 ```bash
 # Copy example configuration
@@ -93,7 +59,7 @@ cp .env.example .env
 nano .env  # or use your favorite editor
 ```
 
-### 4. Run the Application
+### 3. Run the Application
 
 ```bash
 # Start Flask server
@@ -460,15 +426,6 @@ Contributions welcome! Areas for enhancement:
 
 MIT License - Feel free to use, modify, and distribute!
 
-## 🙏 Acknowledgments
-
-- **LangChain** - AI framework
-- **LangGraph** - Agent orchestration
-- **Groq** - Fastest free LLM
-- **Google Gemini** - Quality alternative
-- **DuckDuckGo** - Privacy-respecting search
-- **Flask** - Web framework
-
 ## 📞 Support
 
 For issues, questions, or suggestions:
@@ -494,4 +451,4 @@ For issues, questions, or suggestions:
 
 **Happy traveling! 🌍✈️🏖️**
 
-Built with ❤️ using free AI & open-source tools
+Built with ❤️ using open-source tools
