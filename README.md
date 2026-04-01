@@ -2,7 +2,7 @@
 
 **An intelligent multi-agent travel planning system **
 
-Built with LangGraph,  and DuckDuckGo search — no expensive APIs, no credit cards needed!
+Built with LangGraph,  and DuckDuckGo search
 
 ## ✨ Features
 
