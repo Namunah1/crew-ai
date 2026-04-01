@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoamWise AI — Travel Planner</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">🌍 RoamWise AI</div>
+      <nav class="tabs">
+        <button class="tab active" data-tab="planner">✈️ Planner</button>
+        <button class="tab" data-tab="chat">💬 AI Chat</button>
+        <button class="tab" data-tab="providers">⚙️ Providers</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ── Planner Tab ── -->
+    <section id="tab-planner" class="tab-panel active">
+      <div class="hero">
+        <h1>Plan your perfect trip with AI 🌴</h1>
+        <p>Powered by free AI providers — no credit card needed!</p>
+      </div>
+
+      <div class="card form-card">
+        <h2>Quick Planner</h2>
+        <div class="form-grid">
+          <div class="field">
+            <label>Destination *</label>
+            <input type="text" id="destination" placeholder="e.g. Goa, Bali, Paris" />
+          </div>
+          <div class="field">
+            <label>Origin</label>
+            <input type="text" id="origin" placeholder="e.g. Mumbai, Delhi" />
+          </div>
+          <div class="field">
+            <label>Travel Dates</label>
+            <input type="text" id="dates" placeholder="e.g. Dec 15-20" />
+          </div>
+          <div class="field">
+            <label>Travelers</label>
+            <input type="number" id="travelers" value="2" min="1" max="20" />
+          </div>
+          <div class="field">
+            <label>Budget</label>
+            <select id="budget">
+              <option value="budget">💰 Budget</option>
+              <option value="mid-range" selected>💳 Mid-range</option>
+              <option value="luxury">💎 Luxury</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Preferences</label>
+            <input type="text" id="preferences" placeholder="e.g. beach, adventure, culture" />
+          </div>
+        </div>
+        <button class="btn-primary" onclick="submitPlan()">🚀 Get Quick Plan</button>
+        <div id="plan-result" class="result-box hidden"></div>
+      </div>
+
+      <div class="destinations-section">
+        <h2>Popular Destinations</h2>
+        <div id="destinations-grid" class="destinations-grid">
+          <div class="dest-skeleton"></div>
+          <div class="dest-skeleton"></div>
+          <div class="dest-skeleton"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Chat Tab ── -->
+    <section id="tab-chat" class="tab-panel">
+      <div class="chat-wrapper">
+        <div class="chat-header">
+          <span>🤖 AI Travel Assistant</span>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span id="provider-badge" class="badge">Loading...</span>
+            <button class="btn-reset" onclick="resetChat()" title="Start new conversation">🔄 New Chat</button>
+          </div>
+        </div>
+        <div id="step-indicator" class="step-indicator" style="display:none;"></div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <div class="chat-input-bar">
+          <input id="chat-input" type="text" placeholder="Ask about your trip... (e.g. Plan a trip to Bali)" />
+          <button class="btn-send" onclick="sendChat()">➤</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Providers Tab ── -->
+    <section id="tab-providers" class="tab-panel">
+      <div class="card">
+        <h2>🤖 Free AI Providers</h2>
+        <p class="sub">Configure at least one free API key in your <code>.env</code> file to use RoamWise AI.</p>
+        <div id="providers-list" class="providers-list">Loading...</div>
+        <div class="provider-links">
+          <h3>Get Free API Keys (takes 2 minutes)</h3>
+          <a href="https://console.groq.com" target="_blank" class="provider-link">⚡ Groq (Recommended) — console.groq.com</a>
+          <a href="https://aistudio.google.com" target="_blank" class="provider-link">🔮 Google Gemini — aistudio.google.com</a>
+          <a href="https://dashboard.cohere.com" target="_blank" class="provider-link">🦜 Cohere — dashboard.cohere.com</a>
+          <a href="https://console.mistral.ai" target="_blank" class="provider-link">🌟 Mistral — console.mistral.ai</a>
+        </div>
+        <div class="setup-note">
+          <strong>Setup:</strong> Add your key(s) to <code>.env</code> file:<br>
+          <code>GROQ_API_KEY=gsk_your_key_here</code>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

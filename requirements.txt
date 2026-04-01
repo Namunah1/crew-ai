@@ -1,0 +1,46 @@
+# ================================================================
+# RoamWise AI Travel Planner — Requirements (Fixed)
+# ================================================================
+
+# ── LangChain & LangGraph (Core Framework) ──
+langchain>=0.3.20
+langchain-core>=0.3.50
+langchain-community>=0.3.20
+langgraph>=0.3.0
+pydantic>=2.10.0
+
+# ── FREE AI Provider SDKs (install at least ONE) ──
+# Groq (Fastest & Recommended - free at console.groq.com)
+langchain-groq>=0.3.0
+
+# Google Gemini (free at aistudio.google.com)
+langchain-google-genai>=2.1.0
+
+# Cohere (free at dashboard.cohere.com)
+langchain-cohere>=0.4.0
+
+# Mistral (free at console.mistral.ai)
+langchain-mistralai>=0.2.5
+
+# ── Search Tool ──
+# DuckDuckGo (NO API KEY NEEDED — completely free)
+duckduckgo-search>=6.0.0
+
+# ── Web Framework ──
+flask>=3.0.0
+flask-cors>=5.0.0
+
+# ── Utilities ──
+python-dotenv>=1.0.0
+requests>=2.31.0
+typing-extensions>=4.10.0
+
+# ================================================================
+# SETUP INSTRUCTIONS:
+# ================================================================
+# 1. python -m venv venv
+# 2. source venv/bin/activate   (Windows: venv\Scripts\activate)
+# 3. pip install -r requirements.txt
+# 4. cp .env.example .env  →  add your API key(s)
+# 5. python app.py
+# ================================================================
